@@ -1,0 +1,46 @@
+# Unity generated folders, at root or in a nested client
+[Ll]ibrary/
+[Tt]emp/
+[Oo]bj/
+[Bb]uild/
+[Bb]uilds/
+[Ll]ogs/
+[Uu]ser[Ss]ettings/
+[Mm]emoryCaptures/
+[Rr]ecordings/
+ProfilerCaptures/
+.vs/
+.idea/
+*.csproj
+*.sln
+*.suo
+*.user
+*.unitypackage
+*.apk
+*.aab
+*.ipa
+*.app/
+*.xcarchive/
+*.dSYM/
+.gradle/
+DerivedData/
+# Local credentials and signing
+.env
+.env.*
+!.env.example
+*.keystore
+*.jks
+*.p8
+*.p12
+*.pfx
+*.pem
+*.key
+*.mobileprovision
+*.provisionprofile
+[Ss]ecrets/
+*.local.json
+# Device reports, raw downloads and platform metadata
+DeviceReports/
+RawMapData/
+.DS_Store
+Thumbs.db
